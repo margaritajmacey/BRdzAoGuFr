@@ -1,0 +1,25 @@
+import random
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+random.shuffle(numbers)
+
+print("Randomly shuffled numbers:", numbers)
+
+even_numbers = [num for num in numbers if num % 2 == 0]
+odd_numbers = [num for num in numbers if num % 2 != 0]
+
+print("Even numbers:", even_numbers)
+print("Odd numbers:", odd_numbers)
+
+sum_even_numbers = sum(even_numbers)
+sum_odd_numbers = sum(odd_numbers)
+
+print("Sum of even numbers:", sum_even_numbers)
+print("Sum of odd numbers:", sum_odd_numbers)
+
+if sum_even_numbers > sum_odd_numbers:
+    print("Sum of even numbers is greater than sum of odd numbers")
+elif sum_even_numbers < sum_odd_numbers:
+    print("Sum of odd numbers is greater than sum of even numbers")
+else:
+    print("Sum of even numbers is equal to sum of odd numbers")
